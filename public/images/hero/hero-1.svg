@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750">
+  <defs>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffeef5;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#eef5ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f5ffee;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="dress1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffb3d9;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ff80b3;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="dress2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#a8d0ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#7ab8ff;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="750" fill="url(#bg1)"/>
+  <!-- Dress 1 -->
+  <ellipse cx="200" cy="300" rx="80" ry="180" fill="url(#dress1)" opacity="0.9"/>
+  <path d="M120 200 Q150 180 200 200 Q250 180 280 200" fill="url(#dress1)" opacity="0.8"/>
+  <ellipse cx="200" cy="200" rx="40" ry="30" fill="#fff" opacity="0.3"/>
+  <!-- Dress 2 -->
+  <ellipse cx="420" cy="320" rx="70" ry="160" fill="url(#dress2)" opacity="0.9"/>
+  <path d="M350 240 Q385 220 420 240 Q455 220 490 240" fill="url(#dress2)" opacity="0.8"/>
+  <ellipse cx="420" cy="240" rx="35" ry="25" fill="#fff" opacity="0.3"/>
+  <!-- Decorative elements -->
+  <circle cx="100" cy="100" r="30" fill="#ffcce0" opacity="0.5"/>
+  <circle cx="500" cy="650" r="40" fill="#cce0ff" opacity="0.5"/>
+  <circle cx="50" cy="600" r="20" fill="#ccffe0" opacity="0.5"/>
+  <circle cx="550" cy="150" r="25" fill="#e0ccff" opacity="0.5"/>
+  <!-- Small stars -->
+  <g fill="#ffb3d9" opacity="0.6">
+    <polygon points="300,100 305,115 320,115 308,125 310,140 300,130 290,140 292,125 280,115 295,115"/>
+    <polygon points="150,400 153,408 161,408 155,413 156,421 150,416 144,421 145,413 139,408 147,408" transform="scale(0.5)"/>
+    <polygon points="450,500 454,509 463,509 456,515 457,524 450,518 443,524 444,515 437,509 446,509" transform="scale(0.4)"/>
+  </g>
+  <text x="300" y="700" text-anchor="middle" font-family="Poppins, sans-serif" font-size="24" fill="#ff80b3" font-weight="600">Kids Fashion</text>
+</svg>
